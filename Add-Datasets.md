@@ -70,9 +70,9 @@ Example run:
 
     sudo python datasetuploader.py -s https://api.weblyzard.com/0.2/observations/weblyzard.com/test/ -d wl_area_presence.json -i AreaPresence
 
-Use the version of the dataset commited [here](https://gitlab.semanticlab.net/core/wl_statistical_rest_api/blob/master/scripts/wl_area_presence.json)
+Datasets used in these examples are available in the same folder.
 
-Current version considers both indicator_id and indicator_name as having the same value. If needed, will fix this soon.
+Current version considers both indicator_id and indicator_name as having the same value.
 
 Currently a prefix is added to the id to avoid the situation in which datasets have same ids, and indicator_name and indicator_id are populated via the indicator parameter added to the new version of the script.
 
