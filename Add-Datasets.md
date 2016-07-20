@@ -60,6 +60,8 @@ Basic CRUD operations are described in the [API Interface](https://github.com/we
 
 Use this script - [datasetuploader.py](https://github.com/weblyzard/statistical-tests/blob/master/scripts/datasetuploader.py)
 
+_Update your token before running the script._
+
 You need to call it like this:
 
     sudo python dataset uploader -h
