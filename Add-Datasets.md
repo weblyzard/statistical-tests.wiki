@@ -58,7 +58,7 @@ Basic CRUD operations are described in the [API Interface](https://github.com/we
 
 ### Adding datasets
 
-Use this script - [datasetuploader.py](https://gitlab.semanticlab.net/core/wl_statistical_rest_api/blob/master/src/wl_statistical_rest_api/statistics/datasetuploader.py)
+Use this script - [datasetuploader.py](https://github.com/weblyzard/statistical-tests/blob/master/scripts/datasetuploader.py)
 
 You need to call it like this:
 
@@ -78,7 +78,7 @@ Currently a prefix is added to the id to avoid the situation in which datasets h
 
 Also added a location_id field for datasets that don't have target_location in the classic format.
 
-Here are example usages for the 3 datasets:
+Here are example usages for several datasets:
 
     AREA PRESENCE
     sudo python datasetuploader.py -s https://api.weblyzard.com/0.2/observations/weblyzard.com/test/ -d wl_area_presence.json -i AreaPresence
