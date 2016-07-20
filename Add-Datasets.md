@@ -68,7 +68,7 @@ You need to call it like this:
 
 Example run:
 
-    sudo python datasetuploader.py -s http://localhost:5000/1.0/observations/statistics/ -d /home/adrian/git/wl_statistical_rest_api/scripts/wl_area_presence.json -i AreaPresence
+    sudo python datasetuploader.py -s https://api.weblyzard.com/0.2/observations/weblyzard.com/test/ -d wl_area_presence.json -i AreaPresence
 
 Use the version of the dataset commited [here](https://gitlab.semanticlab.net/core/wl_statistical_rest_api/blob/master/scripts/wl_area_presence.json)
 
@@ -81,10 +81,10 @@ Also added a location_id field for datasets that don't have target_location in t
 Here are example usages for the 3 datasets:
 
     AREA PRESENCE
-    sudo python datasetuploader.py -s http://localhost:5000/1.0/observations/statistics/ -d ~/git/wl_statistical_rest_api/scripts/wl_area_presence.json -i AreaPresence
+    sudo python datasetuploader.py -s https://api.weblyzard.com/0.2/observations/weblyzard.com/test/ -d wl_area_presence.json -i AreaPresence
 
     PEAKS
-    sudo python datasetuploader.py -s http://localhost:5000/1.0/observations/statistics/ -d ~/git/wl_statistical_rest_api/scripts/wl_peaks.json -i Peaks
+    sudo python datasetuploader.py -s https://api.weblyzard.com/0.2/observations/weblyzard.com/test/ -d wl_peaks.json -i Peaks
 
 ### Deleting Datasets
 
