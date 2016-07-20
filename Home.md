@@ -6,4 +6,4 @@ This repository offers examples and tutorials for using the webLyzard Statistica
 
 [Add Datasets](https://github.com/weblyzard/statistical-tests/wiki/Add-Datasets) - explains how to add datasets via the current version of the API.
 
-[Testing the WL SD API}(https://github.com/weblyzard/statistical-tests/wiki/Statistical-Tests) - describes the methodology used for testing the Statistical Data API.
+[Testing the WL SD API](https://github.com/weblyzard/statistical-tests/wiki/Statistical-Tests) - describes the methodology used for testing the Statistical Data API.
