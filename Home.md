@@ -8,4 +8,4 @@ This repository offers examples and tutorials for using the webLyzard Statistica
 
 [Testing the WL SD API](https://github.com/weblyzard/statistical-tests/wiki/Statistical-Tests) - describes the methodology used for testing the Statistical Data API.
 
-[Troubleshooting](https://github.com/weblyzard/statistical-tests/wiki/Troubleshooting) - describes how to fix the various issues that can be found in different versions of Ubuntu.
+[Troubleshooting](https://github.com/weblyzard/statistical-tests/wiki/Troubleshooting) - describes how to fix the various issues that can appear when using the webLyzard Statistical API.
