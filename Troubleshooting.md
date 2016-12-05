@@ -1,3 +1,7 @@
+## Token policy
+
+The authorization token needs to be updated every 8 hours. Please make sure that this is the case, otherwise authorization will fail.
+
 ## Ubuntu 14.04 Issues
 
 Ubuntu 14.04 LTS and its follow-ups (14.05, etc.) come with different requests libraries. In order to make sure that everything works OK the following versions of the libraries need to be installed:
